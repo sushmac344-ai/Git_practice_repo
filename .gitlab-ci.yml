@@ -1,0 +1,8 @@
+stages:
+  - run
+
+run_python:
+  stage: run
+  image: python:3.10
+  script:
+    - python app.py
